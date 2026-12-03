@@ -16,3 +16,10 @@ __pycache__/
 
 # Playwright MCP 가 저장소 맨 위에 만드는 폴더
 .playwright-mcp/
+# 수집 데이터 및 작업 기록 제외
+collect/*.csv
+collect/news_aitimes*.json
+/starbucks_stores.csv
+.starbucks_store_checkpoints/
+.playwright-mcp/
+.superpowers/
