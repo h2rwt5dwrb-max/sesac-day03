@@ -47,6 +47,6 @@ uv run python interview/chat.py
 
 - [v] `todo/requirements.md`와 화면 시안대로 `todo/app.py`를 만들었습니다
 - [v] 앱을 다시 켜도 할 일이 남는 것을 확인했습니다
-- [v] 확인용 입력 3개로 확인하고 자가 채점했습니다. 12개 중 ( )개가 예이고, 안 된 항목 번호는 ( )입니다
+- [v] 확인용 입력 3개로 확인하고 자가 채점했습니다. 12개 중 ( 11)개가 예이고, 안 된 항목 번호는 (10)입니다
 - [ v] 핵심 개념 두 질문의 답을 적었습니다
 - [ v] 과제 2: `collect/requirements-aitimes.md`를 직접 썼고, `collect/news_aitimes.csv`에 1쪽 이상을 모았으며, 같은 링크와 기사 본문이 없는 것을 확인했습니다
